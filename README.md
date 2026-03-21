@@ -6,20 +6,32 @@ This project is designed to reflect **real-world enterprise QA practices** used 
 
 ---
 
+## Highlights
+
+- End-to-end automation covering UI, API, and database layers  
+- Built using industry-standard tools used in enterprise environments  
+- Designed using Page Object Model for maintainability  
+- Integrated with CI/CD pipeline using Jenkins  
+- Supports containerized execution using Docker  
+- Generates professional reports using Allure  
+- Demonstrates real-world QA engineering practices  
+
+---
+
 ## Project Objective
 
 The purpose of this project is to build a scalable and professional automation framework that demonstrates practical QA engineering skills required in modern companies.
 
 The framework covers:
 
-- UI automation
-- API automation
-- database validation
-- BDD testing
-- data-driven testing
-- reporting
-- CI/CD support
-- Docker-based execution
+- UI automation  
+- API automation  
+- database validation  
+- BDD testing  
+- data-driven testing  
+- reporting  
+- CI/CD support  
+- Docker-based execution  
 
 ---
 
@@ -30,69 +42,69 @@ https://parabank.parasoft.com/parabank/index.htm
 
 ParaBank is a demo online banking application used to simulate real banking workflows such as:
 
-- user registration
-- secure login
-- account overview
-- new account creation
-- fund transfer
-- bill payment
-- transaction validation
+- user registration  
+- secure login  
+- account overview  
+- new account creation  
+- fund transfer  
+- bill payment  
+- transaction validation  
 
 ---
 
 ## Technology Stack
 
-- **Language:** Java
-- **Build Tool:** Maven
-- **UI Automation:** Selenium WebDriver
-- **Test Framework:** JUnit 5
-- **API Testing:** REST Assured
-- **BDD:** Cucumber with Gherkin
-- **Database Validation:** JDBC / PostgreSQL
-- **Driver Management:** WebDriverManager
-- **Reporting:** Allure Reports
-- **Mocking:** WireMock
-- **CI/CD:** Jenkins
-- **Containerization:** Docker
+- **Language:** Java  
+- **Build Tool:** Maven  
+- **UI Automation:** Selenium WebDriver  
+- **Test Framework:** JUnit 5  
+- **API Testing:** REST Assured  
+- **BDD:** Cucumber with Gherkin  
+- **Database Validation:** JDBC / PostgreSQL  
+- **Driver Management:** WebDriverManager  
+- **Reporting:** Allure Reports  
+- **Mocking:** WireMock  
+- **CI/CD:** Jenkins  
+- **Containerization:** Docker  
 
 ---
 
 ## Framework Features
 
-- Professional package structure
-- Page Object Model (POM)
-- reusable driver management
-- centralized base test setup
-- UI automation for key banking workflows
-- REST API validation
-- database verification using SQL
-- JSON-based test data management
-- Allure reporting integration
-- Jenkins pipeline support
-- Docker support
-- parallel execution ready
+- Professional package structure  
+- Page Object Model (POM)  
+- reusable driver management  
+- centralized base test setup  
+- UI automation for key banking workflows  
+- REST API validation  
+- database verification using SQL  
+- JSON-based test data management  
+- Allure reporting integration  
+- Jenkins pipeline support  
+- Docker support  
+- parallel execution ready  
 
 ---
 
 ## Implemented Test Scenarios
 
 ### UI Automation
-- User login
-- User registration
-- Open new account
-- Transfer funds
-- Bill payment
-- Account overview
+- User login  
+- User registration  
+- Open new account  
+- Transfer funds  
+- Bill payment  
+- Account overview  
 
 ### API Automation
-- Account API validation
+- Account API validation  
 
 ### Database Validation
-- Database connectivity validation
-- Sample account table verification
+- Database connectivity validation  
+- Sample account table verification  
 
 ### BDD
-- Login feature using Gherkin and Cucumber
+- Login feature using Gherkin and Cucumber  
 
 ---
 
@@ -171,7 +183,7 @@ Contains Cucumber feature files.
 
 How to Run the Project
 1. Clone the repository
-git clone <your-repository-url>
+git clone https://github.com/Srikanth515341/enterprise-banking-test-automation-framework.git
 cd enterprise-banking-test-automation-framework
 2. Run all tests
 mvn clean test
@@ -184,13 +196,9 @@ A Jenkins pipeline file is included in the project root.
 The pipeline performs:
 
 source checkout
-
 Maven clean
-
 test execution
-
 Allure report generation
-
 artifact archiving
 
 File:
@@ -214,75 +222,49 @@ The framework uses Allure Reports for professional test reporting.
 Allure provides:
 
 test execution summary
-
 pass/fail statistics
-
 suite breakdown
-
 execution timing
-
 readable test insights
-
 Real-World QA Practices Demonstrated
 
 This project demonstrates practical QA engineering capabilities such as:
 
 automation framework design
-
 test layer separation
-
 maintainable page objects
-
 reusable base classes
-
 externalized test data
-
 API validation
-
 database validation
-
 BDD approach
-
 reporting and CI/CD readiness
-
 Current Status
 
 The framework currently includes:
 
 working Maven automation project
-
 passing UI automation tests
-
 API and DB validation layers
-
 Allure reporting
-
 Jenkins pipeline
-
 Docker support
-
 Future Enhancements
 
 Possible future improvements:
 
 advanced assertions and validations
-
 screenshots on failure
-
 Excel/CSV data providers
-
 environment-specific configuration files
-
 richer API assertions
-
 contract testing improvements
-
 stronger mocking coverage
-
 GitHub Actions integration
 
-Author
-
-Srikanth Nelluri
-
 This project was built as a professional QA automation portfolio project to demonstrate practical real-world automation engineering skills for full-time QA / SDET opportunities.
+
+Author
+Srikanth Nelluri
+Master's in Software Engineering EPITA – Paris
+Quality Assurance Engineer Intern at Quandela
